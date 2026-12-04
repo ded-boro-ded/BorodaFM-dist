@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "versionCode": 1452,
-  "versionName": "2.12.41",
-  "apkUrl": "https://github.com/ded-boro-ded/BorodaFM-dist/releases/download/v2.12.41/BorodaFM_2.12.41-release.apk",
-  "sha256": "1db7a56f8c74c8c30cc041e188d9be7fc72fc957300801e6125db76a8403f328",
-  "notes": "Каталог 227 станций (+9 с 64 kbps), два варианта виджета, профили буфера и повторы, возобновление после звонка, исправлены заикания и залипания между окнами, старт ~2.3 с",
+  "versionCode": 1453,
+  "versionName": "2.12.42",
+  "apkUrl": "https://github.com/ded-boro-ded/BorodaFM-dist/releases/download/v2.12.42/BorodaFM_2.12.42-release.apk",
+  "sha256": "93d3a41fa8a57c02336fe3102aeafcf081e4818bf61b1f834dcbe3074185d7e6",
+  "notes": "Честные подписи качества, 64 kbps fallback для 50 станций, журнал 1000 строк, авто-качество с пингом перед стартом и минорный техдолг.",
   "mandatory": false,
-  "publishedAt": "2026-12-02T12:44:28Z"
+  "publishedAt": "2026-12-04T17:54:41Z"
 }
